@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Калькулятор відсотків</string>
+    <string name="hint_number">Число</string>
+    <string name="hint_percent">Відсоток, %</string>
+    <string name="btn_calculate">Розрахувати</string>
+    <string name="result_empty">Результат: —</string>
+    <string name="error_input">Введіть число і відсоток</string>
+</resources>
